@@ -1,0 +1,27 @@
+{
+  "name": "unlimitedvolume",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BetterDiscord plugin: turn users, streams and soundboard sounds up past Discord's limits, with per-user left/right balance.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "install-plugin": "node scripts/build.mjs --install",
+    "dev": "node scripts/build.mjs --watch --install",
+    "test": "node test/volume.test.mjs && node test/controller.test.mjs && node test/updater.test.mjs"
+  },
+  "plugin": {
+    "name": "UnlimitedVolume",
+    "author": "michalekjarmark",
+    "description": "Turn users and streams up past 200%, boost soundboard sounds and the overall output, and place each user left or right.",
+    "source": "https://github.com/michalekjarmark/UnlimitedVolume"
+  },
+  "devDependencies": {
+    "@betterdiscord/types": "^1.14.5",
+    "esbuild": "^0.28.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

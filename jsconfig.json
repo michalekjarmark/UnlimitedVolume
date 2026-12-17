@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react",
+    "jsxFactory": "BdApi.React.createElement",
+    "jsxFragmentFactory": "BdApi.React.Fragment",
+    "checkJs": false,
+    "types": ["@betterdiscord/types"]
+  },
+  "include": ["src"]
+}
