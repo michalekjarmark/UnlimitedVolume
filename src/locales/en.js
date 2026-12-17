@@ -27,7 +27,7 @@ export default {
         + "so 400% is 8× louder. In the “Exact volume” field you can type up to {max}%.",
     "settings.showBalance": "Balance slider",
     "settings.showBalanceNote": "Places a person (or a stream) more to the left or right, so in a busy call "
-        + "voices are easier to tell apart. Works with stereo headphones; Discord remembers it on this computer.",
+        + "voices are easier to tell apart. Currently has no effect: Discord's voice engine ignores it (to be removed).",
     "settings.soundboard": "Soundboard",
     "settings.soundboardBoost": "Soundboard boost",
     "settings.soundboardBoostNote": "Makes soundboard sounds played by others (and by you) louder on top of "

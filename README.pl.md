@@ -15,7 +15,8 @@ ponad limity Discorda i pozwala ustawić każdą osobę bardziej w lewo albo w p
 - **Wzmocnienie soundboardu.** Dźwięki z soundboardu głośniej, niż pozwala „Głośność soundboardu”
   Discorda (100%).
 - **Wzmocnienie wyjścia** (eksperymentalne). Dodatkowa głośność wszystkiego, co słyszysz w rozmowach.
-- **Balans.** Suwak lewo/prawo dla każdej osoby i streamu, żeby w tłocznej rozmowie łatwiej rozróżnić głosy.
+- **Balans** *(obecnie nie działa)*. Suwak lewo/prawo dla każdej osoby i streamu. Silnik głosu Discorda
+  przyjmuje to ustawienie, ale je ignoruje, więc nic nie zmienia; zostanie usunięty w następnej wersji.
 - **Lista podgłośnionych osób** w ustawieniach pluginu, z edycją i resetem.
 - Angielski i polski (domyślnie jak język Discorda), aktualizacje z GitHub Releases (dopiero po kliknięciu
   „Aktualizuj”).

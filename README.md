@@ -14,7 +14,8 @@ past Discord's limits, and lets you place each person more to the left or right.
   simply returns to 200%.
 - **Soundboard boost.** Makes soundboard sounds louder than Discord's “Soundboard volume” allows (100%).
 - **Output boost** (experimental). Extra volume for everything you hear in calls.
-- **Balance.** A left/right slider per person or stream, so in a busy call voices are easier to tell apart.
+- **Balance** *(currently not working)*. A left/right slider per person or stream. Discord's voice engine
+  accepts the setting but ignores it, so it has no effect; it will be removed in the next version.
 - **List of boosted people** in the plugin settings, with editing and reset.
 - English and Polish (follows Discord's language), updates from GitHub Releases (only after you click
   “Update”).

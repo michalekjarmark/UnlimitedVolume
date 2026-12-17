@@ -27,7 +27,7 @@ export default {
         + "więc 400% to 8× głośniej. W polu „Dokładna głośność” można wpisać do {max}%.",
     "settings.showBalance": "Suwak balansu",
     "settings.showBalanceNote": "Przesuwa osobę (albo stream) bardziej w lewo lub w prawo, żeby w tłocznej "
-        + "rozmowie łatwiej było rozróżnić głosy. Działa na słuchawkach stereo; Discord pamięta to na tym komputerze.",
+        + "rozmowie łatwiej było rozróżnić głosy. Obecnie nie działa: silnik głosu Discorda to ignoruje (do usunięcia).",
     "settings.soundboard": "Soundboard",
     "settings.soundboardBoost": "Wzmocnienie soundboardu",
     "settings.soundboardBoostNote": "Podgłaśnia dźwięki z soundboardu puszczane przez innych (i przez Ciebie) "
